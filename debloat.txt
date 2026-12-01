@@ -17,3 +17,5 @@ aternos.org##.inline.rectangle.display
 aternos.org##.top.display
 aternos.org##.bottom.display
 aternos.org##.sidebar
+aternos.org##.navigation-exaroton-ad
+aternos.org##.header-help.header-pill
