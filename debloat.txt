@@ -21,9 +21,9 @@ aternos.org##.navigation-exaroton-ad
 aternos.org##.header-help.header-pill
 aternos.org##.header-quests-wrapper
 aternos.org##.content-page > .leaderboard.display
-!aternos.org##.alert-content:has-text(account/quests/ad-token)
-!aternos.org##.alert-danger.alert:has-text(account/quests/ad-token)
-!aternos.org##.alert-body:has-text(account/quests/ad-token)
+aternos.org##.alert-content:has-text(account/quests/ad-token)
+aternos.org##.alert-danger.alert:has-text(account/quests/ad-token)
+aternos.org##.alert-body:has-text(account/quests/ad-token)
 aternos.org##.server-status-countdown-addon.quest-server-reward
 ||aternos.org/ajax/account/quests/$xhr,1p
 ||aternos.org/ajax/account/report-detection$xhr,1p
