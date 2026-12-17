@@ -28,6 +28,6 @@ aternos.org##.server-status-countdown-addon.quest-server-reward
 ||aternos.org/ajax/account/quests/$xhr,1p
 ||aternos.org/ajax/account/report-detection$xhr,1p
 ||aternos.org/account/quests$doc
-||cdn.snigelweb.com/adengine/aternos.org/loader.js$script,from=aternos.org
+!||cdn.snigelweb.com/adengine/aternos.org/loader.js$script,from=aternos.org
 ||applixir.com^$3p,from=aternos.org
 ||cdn.applixir.com^$3p,from=aternos.org
