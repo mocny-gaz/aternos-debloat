@@ -31,3 +31,8 @@ aternos.org##.server-status-countdown-addon.quest-server-reward
 !||cdn.snigelweb.com/adengine/aternos.org/loader.js$script,from=aternos.org
 ||applixir.com^$3p,from=aternos.org
 ||cdn.applixir.com^$3p,from=aternos.org
+||aternos.org/panel/img/exaroton-icon.svg$image
+||aternos.org/panel/img/medal-icon.svg$image
+||aternos.org/panel/img/exaroton.svg$image
+||aternos.org/panel/img/aternos-medal-logos-dark.svg$image
+||aternos.org/panel/img/aternos-medal-logos-light.svg$image
